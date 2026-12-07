@@ -5,7 +5,7 @@ attrs==26.1.0
 filelock==4.2.9
 frozenlist==1.8.0
 fsspec==2026.9.0
-idna==3.20
+idna==3.21
 iniconfig==2.3.1
 Jinja2==3.1.6
 lightning==2.6.6
